@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:17:44.464370+00:00",
+  "generated_at": "2026-12-04T12:51:13.642101+00:00",
   "generator_version": "1.0.0",
   "status": "success",
   "health": {
@@ -14,7 +14,7 @@
       "Solana Foundation": {
         "name": "Solana Foundation",
         "healthy": true,
-        "last_success": 1796325471.0514235,
+        "last_success": 1796388680.5612571,
         "last_error": null,
         "consecutive_failures": 0,
         "success_count": 2,
@@ -33,48 +33,40 @@
           "consensus_achieved": true,
           "healthy_endpoints": 1,
           "required_endpoints": 1,
-          "timestamp": 1796325470.9871507
+          "timestamp": 1796388680.5073736
         },
         {
           "metric": "getSlot",
-          "agreed_value": 477085413,
+          "agreed_value": 477380330,
           "consensus_achieved": true,
           "healthy_endpoints": 1,
           "required_endpoints": 1,
-          "timestamp": 1796325471.0514393
+          "timestamp": 1796388680.561267
         }
       ]
     },
-    "timestamp": "2026-12-03T19:18:38.383312Z"
+    "timestamp": "2026-12-04T12:52:07.048489Z"
   },
-  "alerts": [
-    {
-      "id": "ALERT-DEFI-TVL-(USD)-21",
-      "metric": "DeFi TVL (USD)",
-      "severity": "warning",
-      "current_value": 4442665559.68,
-      "baseline_value": 4605707240.0755625,
-      "threshold": "within 1.8\u03c3 of 4605707240.08",
-      "title": "DeFi TVL (USD) Anomaly Detected",
-      "description": "DeFi TVL (USD) is below historical trend. Current: 4442665559.68, Trend Baseline: 4605707240.08, Deviation: 3.5% (2.2\u03c3). Expected range: 4530381874.85-4681032605.30",
-      "detected_at": "2026-12-03T19:18:38.383081+00:00",
-      "deviation_pct": 3.539992272563274,
-      "confidence_score": 0.5696050094171736
-    }
-  ],
+  "alerts": [],
   "sentiment_correlations": [],
   "tps_forecast": {
-    "forecast": 1965.3,
-    "lower": 1484.7,
-    "upper": 2445.9,
-    "sigma": 480.6,
-    "baseline": 1869.0
+    "forecast": 1864.7,
+    "lower": 1410.0,
+    "upper": 2319.5,
+    "sigma": 454.8,
+    "baseline": 1833.9
   },
   "social_feed": {
     "ingest_status": "live",
     "source_type": "RSS (github, no API key)",
     "source_url": "https://github.com/solana-foundation/solana-improvement-documents/commits/main.atom",
     "items": [
+      {
+        "title": "SIMD-0676: On-Chain Epoch Stakes (#676)",
+        "date": "",
+        "link": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa",
+        "sentiment": "neutral"
+      },
       {
         "title": "rewards: Use live block commission collector (#700)",
         "date": "",
@@ -140,12 +132,6 @@
         "date": "",
         "link": "https://github.com/solana-foundation/solana-improvement-documents/commit/6cf17cb7138d3fac03f5b637c1fde91a00fb48fc",
         "sentiment": "neutral"
-      },
-      {
-        "title": "SIMD-0701: Vote Account v5 (#701)",
-        "date": "",
-        "link": "https://github.com/solana-foundation/solana-improvement-documents/commit/ae7b00f3287a614c5aa5d0a7ceb7bad0cdc4e022",
-        "sentiment": "neutral"
       }
     ],
     "summary": {
@@ -154,7 +140,7 @@
       "bearish": 0,
       "neutral": 20
     },
-    "fetched_at": "2026-12-03T19:17:52.976138+00:00"
+    "fetched_at": "2026-12-04T12:51:22.114124+00:00"
   },
   "dune": {
     "dune_status": "cached",
@@ -199,42 +185,42 @@
     ],
     "note": "Cache is committed to repo; pipeline refreshes it only when a key is supplied. Provenance is fully disclosed in coverage."
   },
-  "alerts_count": 1,
+  "alerts_count": 0,
   "ticker": [
     {
       "label": "SOL / USD",
-      "value": "$67.28",
-      "delta": -7.2,
+      "value": "$66.25",
+      "delta": 5.01,
       "type": "currency"
     },
     {
       "label": "Current TPS",
-      "value": "1,739",
-      "delta": -22.0,
+      "value": "1,455",
+      "delta": -19.7,
       "type": "number"
     },
     {
       "label": "Slot Time",
       "value": "214ms",
-      "delta": -185.6,
+      "delta": -185.8,
       "type": "latency"
     },
     {
       "label": "Epoch",
-      "value": "1104",
-      "subtext": "36.43%",
+      "value": "1105",
+      "subtext": "4.7%",
       "type": "progress"
     },
     {
       "label": "Active Nodes",
-      "value": "637",
+      "value": "639",
       "delta": 0.0,
       "type": "number"
     },
     {
       "label": "DeFi TVL",
-      "value": "$4.44B",
-      "delta": -5.15,
+      "value": "$4.40B",
+      "delta": -5.2,
       "type": "currency"
     },
     {
@@ -246,13 +232,12 @@
   "live_cards": {
     "sol_price": {
       "title": "SOL Price",
-      "value": 67.28,
-      "formatted": "$67.28",
-      "delta_24h_pct": -7.2,
-      "market_cap_usd": 39892503809.25,
-      "volume_24h_usd": 7487430462.02,
+      "value": 66.25,
+      "formatted": "$66.25",
+      "delta_24h_pct": 5.01,
+      "market_cap_usd": 39284619927.17,
+      "volume_24h_usd": 7221750722.63,
       "sparkline": [
-        70.91,
         70.93,
         71.41,
         72.07,
@@ -266,18 +251,18 @@
         70.54,
         73.22,
         72.05,
-        67.28
+        67.28,
+        66.25
       ]
     },
     "network_tps": {
       "title": "Network TPS",
-      "value": 1739.0,
-      "formatted": "1,739",
-      "non_vote_tps": 1739.0,
-      "avg_tps_15m": 2229.3,
-      "delta_pct": -22.0,
+      "value": 1455.3,
+      "formatted": "1,455",
+      "non_vote_tps": 1455.3,
+      "avg_tps_15m": 1813.2,
+      "delta_pct": -19.7,
       "sparkline": [
-        1737.7,
         2421.4,
         1647.5,
         2536.1,
@@ -291,18 +276,18 @@
         2221.2,
         1600.5,
         2528.6,
-        1739.0
+        1739.0,
+        1455.3
       ]
     },
     "active_validators": {
       "title": "Active Validators",
-      "value": 637,
-      "formatted": "637",
-      "delinquent_count": 36,
+      "value": 639,
+      "formatted": "639",
+      "delinquent_count": 34,
       "nakamoto_coefficient": 18,
       "delta_pct": 0.0,
       "sparkline": [
-        656,
         657,
         654,
         654,
@@ -316,43 +301,44 @@
         650,
         648,
         645,
-        637
+        637,
+        639
       ]
     }
   },
   "network": {
-    "current_tps": 1739.0,
-    "non_vote_tps": 1739.0,
-    "avg_tps_15m": 2229.3,
-    "avg_slot_time_ms": 214.4,
-    "current_slot": 477085413,
-    "block_height": 455096268,
-    "total_transactions": 569538158269,
-    "epoch": 1104,
-    "epoch_slot_index": 157382,
+    "current_tps": 1455.3,
+    "non_vote_tps": 1455.3,
+    "avg_tps_15m": 1813.2,
+    "avg_slot_time_ms": 214.2,
+    "current_slot": 477380330,
+    "block_height": 455390912,
+    "total_transactions": 569650052311,
+    "epoch": 1105,
+    "epoch_slot_index": 20298,
     "epoch_slots_total": 432000,
-    "epoch_progress_pct": 36.43,
-    "epoch_time_remaining_hours": 16.4
+    "epoch_progress_pct": 4.7,
+    "epoch_time_remaining_hours": 24.5
   },
   "validators": {
-    "active_validators": 637,
-    "delinquent_validators": 36,
+    "active_validators": 639,
+    "delinquent_validators": 34,
     "total_validators": 673,
-    "total_active_stake_sol": 421906677.37,
-    "total_delinquent_stake_sol": 678783.69,
-    "delinquent_stake_pct": 0.16,
+    "total_active_stake_sol": 420132823.11,
+    "total_delinquent_stake_sol": 248393.9,
+    "delinquent_stake_pct": 0.06,
     "nakamoto_coefficient": 18,
-    "top_10_stake_pct": 24.97,
+    "top_10_stake_pct": 24.69,
     "top_validators": [
       {
         "rank": 1,
         "name": "Validator he1i..uBtk",
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "activated_stake_sol": 16786177.34,
-        "stake_percentage": 3.98,
+        "activated_stake_sol": 16534505.1,
+        "stake_percentage": 3.94,
         "commission": 0,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -360,10 +346,10 @@
         "name": "Validator CcaH..oTN1",
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "activated_stake_sol": 16323681.26,
-        "stake_percentage": 3.87,
+        "activated_stake_sol": 15961737.2,
+        "stake_percentage": 3.8,
         "commission": 7,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -371,10 +357,10 @@
         "name": "Validator 3N7s..iD5g",
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "activated_stake_sol": 11610276.06,
-        "stake_percentage": 2.75,
+        "activated_stake_sol": 11618887.21,
+        "stake_percentage": 2.77,
         "commission": 0,
-        "last_vote": 477085376,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -382,10 +368,10 @@
         "name": "Validator 8Gbw..F8iD",
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "activated_stake_sol": 10147348.91,
-        "stake_percentage": 2.41,
+        "activated_stake_sol": 10148857.5,
+        "stake_percentage": 2.42,
         "commission": 0,
-        "last_vote": 477085382,
+        "last_vote": 477380297,
         "status": "active"
       },
       {
@@ -393,32 +379,32 @@
         "name": "Validator 51JB..UNAm",
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "activated_stake_sol": 9942453.45,
-        "stake_percentage": 2.36,
+        "activated_stake_sol": 9955169.95,
+        "stake_percentage": 2.37,
         "commission": 10,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
         "rank": 6,
-        "name": "Validator Catz..Diqb",
-        "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
-        "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "activated_stake_sol": 9623622.82,
-        "stake_percentage": 2.28,
-        "commission": 5,
-        "last_vote": 477085382,
+        "name": "Validator 26pV..3dJx",
+        "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
+        "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
+        "activated_stake_sol": 9122521.51,
+        "stake_percentage": 2.17,
+        "commission": 7,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
         "rank": 7,
-        "name": "Validator 26pV..3dJx",
-        "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
-        "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "activated_stake_sol": 9125957.83,
-        "stake_percentage": 2.16,
-        "commission": 7,
-        "last_vote": 477085382,
+        "name": "Validator Catz..Diqb",
+        "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
+        "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
+        "activated_stake_sol": 8883101.9,
+        "stake_percentage": 2.11,
+        "commission": 5,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -426,10 +412,10 @@
         "name": "Validator 9QU2..29mF",
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "activated_stake_sol": 8081405.34,
+        "activated_stake_sol": 8082522.23,
         "stake_percentage": 1.92,
         "commission": 7,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -437,10 +423,10 @@
         "name": "Validator Dumi..Zk4a",
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "activated_stake_sol": 6950320.44,
+        "activated_stake_sol": 6950724.91,
         "stake_percentage": 1.65,
         "commission": 0,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -448,10 +434,10 @@
         "name": "Validator CvSb..wycB",
         "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
         "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-        "activated_stake_sol": 6745202.31,
-        "stake_percentage": 1.6,
+        "activated_stake_sol": 6473753.79,
+        "stake_percentage": 1.54,
         "commission": 5,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -459,10 +445,10 @@
         "name": "Validator DdCN..v28m",
         "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
         "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "activated_stake_sol": 6293360.95,
-        "stake_percentage": 1.49,
+        "activated_stake_sol": 6315698.12,
+        "stake_percentage": 1.5,
         "commission": 5,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
         "status": "active"
       },
       {
@@ -470,71 +456,71 @@
         "name": "Validator GHVi..KF5n",
         "vote_pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
         "node_pubkey": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
-        "activated_stake_sol": 5981586.61,
-        "stake_percentage": 1.42,
+        "activated_stake_sol": 6015391.72,
+        "stake_percentage": 1.43,
         "commission": 10,
-        "last_vote": 477085375,
+        "last_vote": 477380291,
         "status": "active"
       },
       {
         "rank": 13,
-        "name": "Validator FKsC..ndvk",
-        "vote_pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
-        "node_pubkey": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
-        "activated_stake_sol": 4845752.44,
-        "stake_percentage": 1.15,
-        "commission": 7,
-        "last_vote": 477085382,
+        "name": "Validator HimW..CmXE",
+        "vote_pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
+        "node_pubkey": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
+        "activated_stake_sol": 4715352.78,
+        "stake_percentage": 1.12,
+        "commission": 8,
+        "last_vote": 477380291,
         "status": "active"
       },
       {
         "rank": 14,
-        "name": "Validator HimW..CmXE",
-        "vote_pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
-        "node_pubkey": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
-        "activated_stake_sol": 4714661.2,
-        "stake_percentage": 1.12,
-        "commission": 8,
-        "last_vote": 477085375,
-        "status": "active"
-      },
-      {
-        "rank": 15,
         "name": "Validator HZKo..SpEc",
         "vote_pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
         "node_pubkey": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
         "activated_stake_sol": 4477329.99,
-        "stake_percentage": 1.06,
+        "stake_percentage": 1.07,
         "commission": 100,
-        "last_vote": 477085382,
+        "last_vote": 477380298,
+        "status": "active"
+      },
+      {
+        "rank": 15,
+        "name": "Validator FKsC..ndvk",
+        "vote_pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
+        "node_pubkey": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
+        "activated_stake_sol": 4367333.79,
+        "stake_percentage": 1.04,
+        "commission": 7,
+        "last_vote": 477380298,
         "status": "active"
       }
     ]
   },
   "supply": {
-    "total_sol": 638650024.25,
-    "circulating_sol": 592946049.8,
-    "non_circulating_sol": 45703974.45,
-    "staked_sol": 421906677.37,
-    "staked_pct": 66.06
+    "total_sol": 638710720.55,
+    "circulating_sol": 593002495.76,
+    "non_circulating_sol": 45708224.79,
+    "staked_sol": 420132823.11,
+    "staked_pct": 65.78
   },
   "price": {
-    "price_usd": 67.28,
-    "change_24h_pct": -7.2,
-    "market_cap_usd": 39892503809.25,
-    "volume_24h_usd": 7487430462.02,
+    "price_usd": 66.25,
+    "change_24h_pct": 5.01,
+    "market_cap_usd": 39284619927.17,
+    "volume_24h_usd": 7221750722.63,
     "ath_usd": 293.31,
-    "last_updated_at": "2026-12-03T19:17:51.189753+00:00"
+    "last_updated_at": "2026-12-04T12:51:20.722312+00:00"
   },
   "sentiment": {
     "sentiment_status": "available",
     "source_type": "CoinGecko community votes + market momentum (no API key)",
     "current": {
-      "timestamp": "2026-12-03T19:17:51.767166+00:00",
-      "score": 0.152,
-      "bullish_pct": 71.11,
-      "bearish_pct": 28.89,
-      "price_momentum_24h_pct": -7.2,
+      "timestamp": "2026-12-04T12:51:21.299436+00:00",
+      "score": 0.279,
+      "bullish_pct": 62.79,
+      "bearish_pct": 37.21,
+      "price_momentum_24h_pct": 5.01,
       "social": {
         "reddit_subscribers": null,
         "reddit_active_48h": null,
@@ -550,9 +536,9 @@
       ]
     },
     "trend_24h": {
-      "avg_sentiment_score": 0.152,
-      "min_sentiment_score": 0.152,
-      "max_sentiment_score": 0.152,
+      "avg_sentiment_score": 0.279,
+      "min_sentiment_score": 0.279,
+      "max_sentiment_score": 0.279,
       "samples": 1
     }
   },
@@ -595,20 +581,16 @@
     "base_fee_sol": 5e-06,
     "median_fee_sol": 2.8e-05,
     "median_fee_usd": 0.0019,
-    "rev_24h_usd": 491169.58,
+    "rev_24h_usd": 1038761.58,
     "rev_methodology": "Proxy calculated from estimated daily non-vote transactions * (base fee + median priority fee) + estimated Jito MEV tips.",
-    "velocity_ratio": 0.262,
+    "velocity_ratio": 0.575,
     "fee_source": "model fallback: no positive priority-fee samples available on public RPC",
-    "tvl_usd": 4442665559.68,
-    "tvl_change_24h_pct": -5.15,
-    "dex_volume_24h_usd": 1163798939.96,
-    "stablecoin_mcap_usd": 11900075918.84,
-    "capital_efficiency_ratio": 0.262,
+    "tvl_usd": 4404859654.23,
+    "tvl_change_24h_pct": -5.2,
+    "dex_volume_24h_usd": 2532778955.67,
+    "stablecoin_mcap_usd": 11731595308.82,
+    "capital_efficiency_ratio": 0.575,
     "historical_tvl_30d": [
-      {
-        "date": "2026-11-04",
-        "tvl": 5386729096.0
-      },
       {
         "date": "2026-11-05",
         "tvl": 5533860075.0
@@ -723,48 +705,52 @@
       },
       {
         "date": "2026-12-03",
-        "tvl": 4415255142.0
+        "tvl": 4618009348.0
+      },
+      {
+        "date": "2026-12-04",
+        "tvl": 4377659216.0
       }
     ],
     "top_defi_protocols": [
       {
         "name": "Sanctum Validator LSTs",
-        "tvl_usd": 1181736266.05,
+        "tvl_usd": 1137505379.6,
         "type": "Liquid Staking"
       },
       {
         "name": "Kamino Lend",
-        "tvl_usd": 1075091549.67,
+        "tvl_usd": 1065502465.91,
         "type": "Lending"
       },
       {
         "name": "Jupiter Lend",
-        "tvl_usd": 954658347.56,
+        "tvl_usd": 916096880.66,
         "type": "Lending"
       },
       {
         "name": "Raydium AMM",
-        "tvl_usd": 733482117.93,
+        "tvl_usd": 737810694.41,
         "type": "Dexs"
       },
       {
         "name": "Jito Liquid Staking",
-        "tvl_usd": 684785849.06,
+        "tvl_usd": 676658915.47,
         "type": "Liquid Staking"
       },
       {
         "name": "Binance Staked SOL",
-        "tvl_usd": 643795992.27,
+        "tvl_usd": 633631925.89,
         "type": "Liquid Staking"
       },
       {
         "name": "Jupiter Perpetual Exchange",
-        "tvl_usd": 550556903.32,
+        "tvl_usd": 552967829.58,
         "type": "Derivatives"
       },
       {
         "name": "Jupiter Staked SOL",
-        "tvl_usd": 372675941.66,
+        "tvl_usd": 313288367.1,
         "type": "Liquid Staking"
       }
     ]
@@ -848,10 +834,6 @@
   },
   "historical_trends": {
     "tps": [
-      {
-        "timestamp": "2026-11-20T00:15:10.832205+00:00",
-        "value": 1690.5
-      },
       {
         "timestamp": "2026-11-20T14:50:53.283833+00:00",
         "value": 3015.1
@@ -967,13 +949,13 @@
       {
         "timestamp": "2026-12-03T19:17:44.464370+00:00",
         "value": 1739.0
+      },
+      {
+        "timestamp": "2026-12-04T12:51:13.642101+00:00",
+        "value": 1455.3
       }
     ],
     "sol_price": [
-      {
-        "timestamp": "2026-11-20T00:15:10.832205+00:00",
-        "value": 73.14
-      },
       {
         "timestamp": "2026-11-20T14:50:53.283833+00:00",
         "value": 70.82
@@ -1089,13 +1071,13 @@
       {
         "timestamp": "2026-12-03T19:17:44.464370+00:00",
         "value": 67.28
+      },
+      {
+        "timestamp": "2026-12-04T12:51:13.642101+00:00",
+        "value": 66.25
       }
     ],
     "tvl": [
-      {
-        "timestamp": "2026-11-20T00:15:10.832205+00:00",
-        "value": 4730843117.11
-      },
       {
         "timestamp": "2026-11-20T14:50:53.283833+00:00",
         "value": 4677758004.49
@@ -1211,13 +1193,13 @@
       {
         "timestamp": "2026-12-03T19:17:44.464370+00:00",
         "value": 4442665559.68
+      },
+      {
+        "timestamp": "2026-12-04T12:51:13.642101+00:00",
+        "value": 4404859654.23
       }
     ],
     "validators": [
-      {
-        "timestamp": "2026-11-20T00:15:10.832205+00:00",
-        "value": 659
-      },
       {
         "timestamp": "2026-11-20T14:50:53.283833+00:00",
         "value": 661
@@ -1333,13 +1315,13 @@
       {
         "timestamp": "2026-12-03T19:17:44.464370+00:00",
         "value": 637
+      },
+      {
+        "timestamp": "2026-12-04T12:51:13.642101+00:00",
+        "value": 639
       }
     ],
     "historical_tvl_30d": [
-      {
-        "date": "2026-11-04",
-        "tvl": 5386729096.0
-      },
       {
         "date": "2026-11-05",
         "tvl": 5533860075.0
@@ -1454,7 +1436,11 @@
       },
       {
         "date": "2026-12-03",
-        "tvl": 4415255142.0
+        "tvl": 4618009348.0
+      },
+      {
+        "date": "2026-12-04",
+        "tvl": 4377659216.0
       }
     ]
   },
