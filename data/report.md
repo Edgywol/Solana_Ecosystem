@@ -1,11 +1,11 @@
 # ⚡ Solana Ecosystem Intelligence & Health Report
 
-**Generated At (UTC):** `2026-12-10T12:51:22.043326+00:00`  
+**Generated At (UTC):** `2026-12-11T08:50:57.705927+00:00`  
 **Cluster Health:** `🟢 Operational`  
-**Current Epoch:** `1110` (`66.2%` complete, ~8.7h remaining)
+**Current Epoch:** `1111` (`43.87%` complete, ~14.4h remaining)
 
 ## 📌 Executive Summary
-Solana mainnet-beta is currently processing **1,397 TPS** (non-vote TPS: ~1,397) with an average slot time of **213.9ms**. SOL is trading at **$59.99** (-3.07% 24h) with total ecosystem TVL of **$4.22B** and 24h DEX volume of **$1.32B**. The network is secured by **637 active validators** with a Nakamoto coefficient of **18**.
+Solana mainnet-beta is currently processing **2,568 TPS** (non-vote TPS: ~2,568) with an average slot time of **214.3ms**. SOL is trading at **$56.98** (-4.49% 24h) with total ecosystem TVL of **$4.04B** and 24h DEX volume of **$1.16B**. The network is secured by **636 active validators** with a Nakamoto coefficient of **18**.
 
 ## 🚨 Anomaly & Risk Telemetry
 > [!NOTE]
@@ -14,29 +14,29 @@ Solana mainnet-beta is currently processing **1,397 TPS** (non-vote TPS: ~1,397)
 ## 📊 Core Ecosystem Indicators
 | Metric | Current Value | 24h / Baseline Delta | Status / Notes |
 |---|---|---|---|
-| **SOL Price** | `$59.99` | `-3.07%` | Market Cap: `$35.64B` |
-| **Network Throughput** | `1,396.8 TPS` | `15m Avg: 1,173 TPS` | True Non-Vote: `1,397 TPS` |
-| **Slot Duration** | `213.9ms` | `Target: 400.0ms` | Current Slot: `479806015` |
-| **DeFi TVL** | `$4.220B` | `+1.12%` | Capital Turnover: `0.31x` |
-| **24h DEX Volume** | `$1.318B` | — | High on-chain velocity |
-| **Stablecoin Supply** | `$12.959B` | — | USDC/USDT on Solana |
-| **Real Economic Value (REV)** | `$550,133 / day` | — | Base + Priority + Jito MEV tips |
-| **Active Validators** | `637 nodes` | `Delinquent: 38` | Stake: `413.6M SOL` |
-| **Nakamoto Coefficient** | `18` | `Top 10 Stake: 25.03%` | Min nodes to halt consensus |
+| **SOL Price** | `$56.98` | `-4.49%` | Market Cap: `$33.86B` |
+| **Network Throughput** | `2,568.0 TPS` | `15m Avg: 2,066 TPS` | True Non-Vote: `2,568 TPS` |
+| **Slot Duration** | `214.3ms` | `Target: 400.0ms` | Current Slot: `480141555` |
+| **DeFi TVL** | `$4.037B` | `-5.79%` | Capital Turnover: `0.29x` |
+| **24h DEX Volume** | `$1.161B` | — | High on-chain velocity |
+| **Stablecoin Supply** | `$12.691B` | — | USDC/USDT on Solana |
+| **Real Economic Value (REV)** | `$485,947 / day` | — | Base + Priority + Jito MEV tips |
+| **Active Validators** | `636 nodes` | `Delinquent: 42` | Stake: `412.1M SOL` |
+| **Nakamoto Coefficient** | `18` | `Top 10 Stake: 25.11%` | Min nodes to halt consensus |
 
 ## 🛡️ Top Validator Nodes by Activated Stake
 | Rank | Validator Entity | Active Stake (SOL) | Stake Share | Commission | Last Vote Slot | Status |
 |---|---|---|---|---|---|---|
-| **#1** | `Validator he1i..uBtk` | `16,329,808 SOL` | `3.95%` | `0%` | `479805989` | 🟢 Active |
-| **#2** | `Validator CcaH..oTN1` | `16,203,185 SOL` | `3.92%` | `7%` | `479805989` | 🟢 Active |
-| **#3** | `Validator 3N7s..iD5g` | `11,479,220 SOL` | `2.78%` | `0%` | `479805989` | 🟢 Active |
-| **#4** | `Validator 51JB..UNAm` | `10,197,784 SOL` | `2.47%` | `10%` | `479805989` | 🟢 Active |
-| **#5** | `Validator 8Gbw..F8iD` | `10,103,111 SOL` | `2.44%` | `0%` | `479805989` | 🟢 Active |
-| **#6** | `Validator 26pV..3dJx` | `8,931,992 SOL` | `2.16%` | `7%` | `479805989` | 🟢 Active |
-| **#7** | `Validator Catz..Diqb` | `8,901,117 SOL` | `2.15%` | `5%` | `479805989` | 🟢 Active |
-| **#8** | `Validator 9QU2..29mF` | `7,947,829 SOL` | `1.92%` | `7%` | `479805989` | 🟢 Active |
-| **#9** | `Validator Dumi..Zk4a` | `7,006,837 SOL` | `1.69%` | `0%` | `479805989` | 🟢 Active |
-| **#10** | `Validator DdCN..v28m` | `6,438,151 SOL` | `1.56%` | `5%` | `479805989` | 🟢 Active |
+| **#1** | `Validator he1i..uBtk` | `16,336,394 SOL` | `3.96%` | `0%` | `480141528` | 🟢 Active |
+| **#2** | `Validator CcaH..oTN1` | `16,316,860 SOL` | `3.96%` | `7%` | `480141528` | 🟢 Active |
+| **#3** | `Validator 3N7s..iD5g` | `11,404,734 SOL` | `2.77%` | `0%` | `480141527` | 🟢 Active |
+| **#4** | `Validator 51JB..UNAm` | `10,173,284 SOL` | `2.47%` | `10%` | `480141528` | 🟢 Active |
+| **#5** | `Validator 8Gbw..F8iD` | `9,966,167 SOL` | `2.42%` | `0%` | `480141528` | 🟢 Active |
+| **#6** | `Validator 26pV..3dJx` | `8,978,085 SOL` | `2.18%` | `7%` | `480141528` | 🟢 Active |
+| **#7** | `Validator Catz..Diqb` | `8,949,201 SOL` | `2.17%` | `5%` | `480141528` | 🟢 Active |
+| **#8** | `Validator 9QU2..29mF` | `7,984,247 SOL` | `1.94%` | `7%` | `480141528` | 🟢 Active |
+| **#9** | `Validator Dumi..Zk4a` | `6,909,490 SOL` | `1.68%` | `0%` | `480141528` | 🟢 Active |
+| **#10** | `Validator DdCN..v28m` | `6,449,307 SOL` | `1.57%` | `5%` | `480141528` | 🟢 Active |
 
 ## 🚀 Key Upcoming Protocol & Runtime Upgrades
 ### Alpenglow Consensus Optimization (Consensus)
